@@ -44,7 +44,7 @@ tv_search_list = [
     "mobland s02e11",
     "monarch legacy of monsters s03e01",
     "ncis origins s03e07",
-    "ncis s24e06",
+    "ncis s24e07",
     "ncis sydney s04e01",
     "ncis new york s01e07",
     "obi-wan kenobi s02e01",
@@ -64,7 +64,7 @@ tv_search_list = [
     "wonderman s02e01",
     "little house on the prairie (2026) s02e01",
     "visionquest s01e10",
-    "the lord of the rings the rings of power s03e06",
+    "the lord of the rings the rings of power s03e07",
     "lanterns s01e09",
 ]
 
