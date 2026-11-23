@@ -25,7 +25,7 @@ movie_search_list = [
     "godzilla minus zero",
     "jumanji open world (2026)",
     "top gun 3 (2026)",
-    "the end of oak street"
+    "the end of oak street",
     "wild horse nine (2026)",
     "wildwood (2026)",
     "ebenezer (2026)",
@@ -49,7 +49,7 @@ tv_search_list = [
     "ncis new york s01e07",
     "obi-wan kenobi s02e01",
     "orville s04e01",
-    "percy jackson and the olympians s03e02",
+    "percy jackson and the olympians s03e03",
     "prehistoric planet s04e01",
     "shogun s02e01",
     "silo s04e01",
