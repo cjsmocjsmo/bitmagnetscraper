@@ -64,7 +64,7 @@ tv_search_list = [
     "wonderman s02e01",
     "little house on the prairie (2026) s02e01",
     "visionquest s01e10",
-    "the lord of the rings the rings of power s03e07",
+    "the lord of the rings the rings of power s03e08",
     "lanterns s01e09",
 ]
 
