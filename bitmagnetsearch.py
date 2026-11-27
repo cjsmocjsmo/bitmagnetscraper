@@ -25,10 +25,10 @@ movie_search_list = [
     "godzilla minus zero",
     "jumanji open world (2026)",
     "top gun 3 (2026)",
-    "the end of oak street",
     "wild horse nine (2026)",
     "wildwood (2026)",
     "ebenezer (2026)",
+    "the europa concept",
 ]
 
 tv_search_list = [
