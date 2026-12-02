@@ -49,7 +49,7 @@ tv_search_list = [
     "ncis new york s01e07",
     "obi-wan kenobi s02e01",
     "orville s04e01",
-    "percy jackson and the olympians s03e03",
+    "percy jackson and the olympians s03e04",
     "prehistoric planet s04e01",
     "shogun s02e01",
     "silo s04e01",
@@ -64,7 +64,7 @@ tv_search_list = [
     "wonderman s02e01",
     "little house on the prairie (2026) s02e01",
     "visionquest s01e10",
-    "the lord of the rings the rings of power s03e08",
+    "the lord of the rings the rings of power s03e09",
     "lanterns s01e09",
     "blade runner 2099 S02E01",
 ]
