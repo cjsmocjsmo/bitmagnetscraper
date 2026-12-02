@@ -29,6 +29,7 @@ movie_search_list = [
     "wildwood (2026)",
     "ebenezer (2026)",
     "the europa concept",
+    "star wars starfighter"
 ]
 
 tv_search_list = [
