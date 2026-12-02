@@ -66,6 +66,7 @@ tv_search_list = [
     "visionquest s01e10",
     "the lord of the rings the rings of power s03e08",
     "lanterns s01e09",
+    "blade runner 2099 S02E01",
 ]
 
 total_tv = []
