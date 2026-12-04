@@ -28,8 +28,8 @@ movie_search_list = [
     "wild horse nine (2026)",
     "wildwood (2026)",
     "ebenezer (2026)",
-    "the europa concept",
-    "star wars starfighter"
+    "the europa concept (2026)",
+    "star wars starfighter (2026)",
 ]
 
 tv_search_list = [
@@ -44,13 +44,13 @@ tv_search_list = [
     "mandalorian s04e01",
     "mobland s02e11",
     "monarch legacy of monsters s03e01",
-    "ncis origins s03e07",
+    "ncis origins s03e08",
     "ncis s24e07",
     "ncis sydney s04e01",
     "ncis new york s01e07",
     "obi-wan kenobi s02e01",
     "orville s04e01",
-    "percy jackson and the olympians s03e04",
+    "percy jackson and the olympians s03e05",
     "prehistoric planet s04e01",
     "shogun s02e01",
     "silo s04e01",
