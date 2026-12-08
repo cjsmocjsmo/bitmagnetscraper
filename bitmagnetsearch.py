@@ -68,6 +68,10 @@ tv_search_list = [
     "the lord of the rings the rings of power s03e09",
     "lanterns s01e09",
     "blade runner 2099 S02E01",
+    "the pitt S02E01",
+    "xmen97 s02e01",
+    "deadloch s02e01",
+
 ]
 
 total_tv = []
