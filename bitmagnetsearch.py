@@ -30,6 +30,7 @@ movie_search_list = [
     "ebenezer (2026)",
     "the europa concept (2026)",
     "star wars starfighter (2026)",
+    "dune 3 (2026)",
 ]
 
 tv_search_list = [
@@ -47,7 +48,7 @@ tv_search_list = [
     "ncis origins s03e09",
     "ncis s24e09",
     "ncis sydney s04e01",
-    "ncis new york s01e08",
+    "ncis new york s01e09",
     "obi-wan kenobi s02e01",
     "orville s04e01",
     "percy jackson and the olympians s03e05",
@@ -70,7 +71,7 @@ tv_search_list = [
     "blade runner 2099 S02E01",
     "the pitt S03E01",
     "xmen97 s02e01",
-    "deadloch s02e01",
+    "deadloch s03e01",
 
 ]
 
