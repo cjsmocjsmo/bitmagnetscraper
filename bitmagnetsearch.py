@@ -21,8 +21,8 @@ except ImportError:
 import requests
 
 movie_search_list = [
-    "avengers doomsday",
-    "godzilla minus zero",
+    "avengers doomsday (2026)",
+    "godzilla minus zero (2026)",
     "jumanji open world (2026)",
     "top gun 3 (2026)",
     "wild horse nine (2026)",
@@ -30,7 +30,8 @@ movie_search_list = [
     "ebenezer (2026)",
     "the europa concept (2026)",
     "star wars starfighter (2026)",
-    "dune 3 (2026)",
+    "dune part 3 (2026)",
+    "dr seuss the grinch",
 ]
 
 tv_search_list = [
@@ -51,7 +52,7 @@ tv_search_list = [
     "ncis new york s01e09",
     "obi-wan kenobi s02e01",
     "orville s04e01",
-    "percy jackson and the olympians s03e05",
+    "percy jackson and the olympians s03e09",
     "prehistoric planet s04e01",
     "shogun s02e01",
     "silo s04e01",
@@ -72,6 +73,7 @@ tv_search_list = [
     "the pitt S03E01",
     "xmen97 s02e01",
     "deadloch s03e01",
+    "harry potter s01e01",
 
 ]
 
