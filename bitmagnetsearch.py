@@ -25,13 +25,12 @@ movie_search_list = [
     "godzilla minus zero (2026)",
     "jumanji open world (2026)",
     "top gun 3 (2026)",
-    "wild horse nine (2026)",
     "wildwood (2026)",
     "ebenezer (2026)",
     "the europa concept (2026)",
     "star wars starfighter (2026)",
-    "dune part 3 (2026)",
-    "dr seuss the grinch",
+    "dune part three (2026)",
+    "roy gunn (2026)",
 ]
 
 tv_search_list = [
@@ -73,7 +72,7 @@ tv_search_list = [
     "the pitt S03E01",
     "xmen97 s02e01",
     "deadloch s03e01",
-    "harry potter s01e01",
+    "harry potter and the philosopher's stone s01e01",
 
 ]
 
